@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+# Local or industrial source / evidence is never automatically committed
+local_private/
+original_code/new1.py
+original_code/ur10_postprocessor.py
+original_code/new1_complete_mujoco_motion.py
+thesis_logs/
+evidence/*.log
+evidence/*.csv
+evidence/*.txt
+# generated outputs
+generated/
+# ROS 2 build
+install/
+log/
+# credentials
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+# unwanted files
+.DS_Store
+Thumbs.db
+
+# Additional user footage and backups
+*.mp4
+*.mov
+*.mkv
+*.zip
+*_private/
+video_review/

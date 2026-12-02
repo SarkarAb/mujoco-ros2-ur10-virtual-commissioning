@@ -1,0 +1,11 @@
+{
+  "data_classification": "SYNTHETIC_ILLUSTRATIVE",
+  "description": "Educational example: grid, base pose and TCP based on thesis; synthetic workpiece centre is NOT actual industrial data.",
+  "robot_base_position_world_m": [0.55, 0.50, 0.99],
+  "robot_base_yaw_deg": -90.0,
+  "synthetic_workpiece_center_world_m": [0.80, 0.15, 0.95],
+  "grid_local_x_m": [-0.20, -0.12, -0.04, 0.04, 0.12, 0.20],
+  "grid_local_y_m": [-0.065, 0.0, 0.065],
+  "tcp_length_m": 0.22,
+  "tip_z_offsets_m": {"approach": 0.300, "preposition": 0.140, "depth": 0.020}
+}

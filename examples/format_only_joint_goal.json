@@ -1,0 +1,8 @@
+{
+  "comment": "Only a static example of the JSON schema. NOT the thesis trajectory. Do not execute on a physical robot.",
+  "joint_names": ["shoulder_pan_joint", "shoulder_lift_joint", "elbow_joint", "wrist_1_joint", "wrist_2_joint", "wrist_3_joint"],
+  "points": [
+    {"positions_rad": [0, -1.35, 1.55, -1.75, -1.57, 0], "time_from_start_s": 0.01},
+    {"positions_rad": [0, -1.35, 1.55, -1.75, -1.57, 0], "time_from_start_s": 1.01}
+  ]
+}

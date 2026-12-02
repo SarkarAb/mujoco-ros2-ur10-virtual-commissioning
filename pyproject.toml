@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ur10-mujoco-task-transfer"
+version = "0.1.0"
+description = "Offline reference tools for an academic MuJoCo to UR10 ROS 2 transfer workflow"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Abdullah Bin Masood"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ur10-transfer-demo = "ur10_transfer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
